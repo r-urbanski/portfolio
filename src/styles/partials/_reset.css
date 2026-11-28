@@ -1,0 +1,134 @@
+@import './_var.css';
+
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 100;
+    font-display: swap;
+    src: url('../../assets/fonts/Poppins-100.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 200;
+    font-display: swap;
+    src: url('../../assets/fonts/Poppins-200.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 300;
+    font-display: swap;
+    src: url('../../assets/fonts/Poppins-300.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-display: swap;
+    src: url('../../assets/fonts/Poppins-400.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-display: swap;
+    src: url('../../assets/fonts/Poppins-500.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-display: swap;
+    src: url('../../assets/fonts/Poppins-600.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 700;
+    font-display: swap;
+    src: url('../../assets/fonts/Poppins-700.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 800;
+    font-display: swap;
+    src: url('../../assets/fonts/Poppins-800.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Poppins';
+    font-weight: 900;
+    font-display: swap;
+    src: url('../../assets/fonts/Poppins-900.ttf') format('truetype');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+}
+
+html {
+    font-size: var(--font-size);
+    color: var(--text-color-primary);
+    line-height: 1.2;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--body-bg-primary);
+}
+
+#root {
+    overflow-y: auto;
+    overflow-x: hidden;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: var(--h1-font-size);
+}
+h2 {
+    font-size: var(--h2-font-size);
+}
+h3 {
+    font-size: var(--h3-font-size);
+}
+h4 {
+    font-size: var(--h4-font-size);
+}
+h5 {
+    font-size: var(--h5-font-size);
+}
+
+ul,
+ol {
+    list-style-position: inside;
+}
+
+p {
+    font-size: var(--p-font-size);
+}
+
+a {
+    color: var(--text-color-primary);
+    font-size: var(--a-font-size);
+    text-decoration: none;
+    display: inline-block;
+    transition: color 0.2s ease-in-out;
+
+    &:hover {
+        color: var(--primary-text);
+    }
+}

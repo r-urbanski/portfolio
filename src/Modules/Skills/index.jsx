@@ -6,6 +6,8 @@ import Frontend from '../../assets/images/skills/frontend.webp'
 import Backend from '../../assets/images/skills/backend.webp'
 import Server from '../../assets/images/skills/server.webp'
 
+import './skills.css'
+
 const Skill = ({ image, header, text }) => {
     return (
         <article className='skill'>

@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 
-import './header.scss'
-
 import BrandIcon from '../../assets/images/brand-icon.webp'
 
 import { CgMenuGridO, CgClose } from 'react-icons/cg'
+
+import './header.css'
 
 const Header = () => {
     useEffect(() => {

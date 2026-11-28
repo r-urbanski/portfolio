@@ -38,6 +38,12 @@ section#hero-section {
 
     figure {
         width: 40%;
+        overflow: hidden;
+        border-radius: 50%;
+
+        img {
+            scale: 1.2;
+        }
     }
 
     &.section-show {
@@ -47,13 +53,13 @@ section#hero-section {
         }
     }
 
-    @include media-custom(2200px) {
+    @media (max-width: 2200px) {
         div.module {
             max-height: unset;
         }
     }
 
-    @include media(xxl) {
+    @media (max-width: 1399.98px) {
         aside {
             h1 {
                 font-size: 4.75rem;
@@ -61,7 +67,7 @@ section#hero-section {
         }
     }
 
-    @include media(xl) {
+    @media (max-width: 1199.98px) {
         aside {
             h1 {
                 font-size: 4rem;
@@ -69,7 +75,7 @@ section#hero-section {
         }
     }
 
-    @include media(lg) {
+    @media (max-width: 991.98px) {
         div.module {
             flex-direction: column-reverse;
             gap: 2rem;

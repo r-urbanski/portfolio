@@ -1,6 +1,7 @@
 section#doswiadczenie {
-    padding-block: $section-padding;
-    background-color: $body-bg-secondary;
+    padding-block: var(--section-padding);
+    background-color: var(--body-bg-secondary);
+    --mix: color-mix(in srgb, #fff 2%, var(--body-bg-primary));
 
     .module {
         display: flex;
@@ -18,7 +19,7 @@ section#doswiadczenie {
             position: absolute;
             width: 6px;
             height: 0;
-            background-color: rgba(#fff, 0.3);
+            background-color: rgba(255, 255, 255, 0.3);
             border-radius: 10px;
             top: 0;
             left: 50%;
@@ -45,7 +46,7 @@ section#doswiadczenie {
                 transform: translateX(50%);
                 width: 25px;
                 aspect-ratio: 1;
-                background-color: mix(#000, #fff, 25%);
+                background-color: color-mix(in srgb, #000 25%, #fff);
                 border-radius: 50%;
             }
 
@@ -59,9 +60,9 @@ section#doswiadczenie {
                     z-index: 2;
                     top: 15%;
                     right: 30px;
-                    border: medium solid mix(#fff, $body-bg-primary, 2%);
+                    border: medium solid var(--mix);
                     border-width: 10px 0 10px 10px;
-                    border-color: transparent transparent transparent mix(#fff, $body-bg-primary, 2%);
+                    border-color: transparent transparent transparent var(--mix);
                 }
             }
 
@@ -74,9 +75,9 @@ section#doswiadczenie {
                     z-index: 2;
                     top: 15%;
                     left: 26px;
-                    border: medium solid mix(#fff, $body-bg-primary, 2%);
+                    border: medium solid var(--mix);
                     border-width: 15px 15px 15px 0;
-                    border-color: transparent mix(#fff, $body-bg-primary, 2%) transparent transparent;
+                    border-color: transparent var(--mix) transparent transparent;
                 }
 
                 &::after {
@@ -86,24 +87,24 @@ section#doswiadczenie {
             }
 
             div.content {
-                background-color: mix(#fff, $body-bg-primary, 2%);
+                background-color: var(--mix);
                 text-align: center;
                 color: #fff;
                 border-radius: 6px;
                 padding: 20px 30px;
-                box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+                box-shadow: var(--box-shadow);
 
                 h3 {
                     font-size: 2rem;
                 }
 
                 p.date {
-                    color: $primary-text;
+                    color: var(--primary-text);
                     font-size: 1.25rem;
                 }
 
                 p.position {
-                    color: $text-color-secondary;
+                    color: var(--text-color-secondary);
                 }
             }
         }
@@ -135,7 +136,7 @@ section#doswiadczenie {
         }
     }
 
-    @include media(xxl) {
+    @media (max-width: 1399.98px) {
         section#experience-timeline {
             article.one-position {
                 width: 50%;
@@ -143,7 +144,7 @@ section#doswiadczenie {
         }
     }
 
-    @include media(lg) {
+    @media (max-width: 991.98px) {
         section#experience-timeline {
             &::after {
                 left: 0;
@@ -168,9 +169,9 @@ section#doswiadczenie {
                         top: 15%;
                         left: 20px;
                         right: unset;
-                        border: medium solid mix(#fff, $body-bg-primary, 2%);
+                        border: medium solid var(--mix);
                         border-width: 15px 15px 15px 0;
-                        border-color: transparent mix(#fff, $body-bg-primary, 2%) transparent transparent;
+                        border-color: transparent var(--mix) transparent transparent;
                     }
 
                     &::after {
@@ -199,7 +200,8 @@ section#doswiadczenie {
                     }
 
                     h5,
-                    p.position, p.date {
+                    p.position,
+                    p.date {
                         font-size: 1rem;
                     }
                 }
@@ -207,17 +209,15 @@ section#doswiadczenie {
         }
     }
 
-    @include media(md) {
-        padding-block: $section-padding-md;
-        padding-inline: $section-padding-sm;
+    @media (max-width: 767.98px) {
+        padding-block: var(--section-padding-md);
+        padding-inline: var(--section-padding-sm);
     }
 
-    @include media(sm) {
+    @media (max-width: 575.98px) {
         section#experience-timeline {
             article.one-position {
                 div.content {
-
-
                     h3 {
                         font-size: 1.2rem;
                     }

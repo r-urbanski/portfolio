@@ -1,6 +1,6 @@
-import './footer.scss'
-
 import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa6'
+
+import './footer.css'
 
 const Footer = () => {
     const date = new Date().getFullYear()

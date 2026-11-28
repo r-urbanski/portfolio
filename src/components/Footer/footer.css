@@ -1,8 +1,5 @@
-@import '../../styles/partials/var';
-@import '../../styles/partials/mixins';
-
 footer#footer {
-    background-color: $body-bg-secondary;
+    background-color: var(--body-bg-secondary);
 
     div.module {
         display: flex;
@@ -16,7 +13,7 @@ footer#footer {
             margin: 0;
 
             span {
-                color: $text-color-secondary;
+                color: var(--text-color-secondary);
             }
         }
     }
@@ -33,7 +30,7 @@ footer#footer {
         }
     }
 
-    @include media(sm) {
+    @media (max-width: 575.98px) {
         div.module {
             flex-direction: column-reverse;
             gap: 1rem;
