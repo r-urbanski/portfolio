@@ -1,5 +1,5 @@
 section#kontakt {
-    padding-block: $section-padding;
+    padding-block: var(--section-padding);
 
     section#contact-wrapper {
         display: flex;
@@ -13,7 +13,9 @@ section#kontakt {
 
             opacity: 0;
             transform: translateY(20%);
-            transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+            transition:
+                opacity 0.3s ease-in-out,
+                transform 0.3s ease-in-out;
 
             &.para-show {
                 opacity: 1;
@@ -47,10 +49,10 @@ section#kontakt {
             }
 
             a.contact {
-                background-color: $body-bg-secondary;
+                background-color: var(--body-bg-secondary);
                 border-radius: 10px;
                 padding: 1rem 2rem;
-                box-shadow: $box-shadow;
+                box-shadow: var(--box-shadow);
 
                 display: flex;
                 align-items: center;
@@ -58,7 +60,9 @@ section#kontakt {
 
                 opacity: 0;
                 transform: translateY(20%);
-                transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+                transition:
+                    opacity 0.3s ease-in-out,
+                    transform 0.3s ease-in-out;
 
                 -webkit-tap-highlight-color: transparent;
 
@@ -66,7 +70,7 @@ section#kontakt {
                     color: unset;
                     svg,
                     h3 {
-                        color: $primary-text;
+                        color: var(--primary-text);
                     }
                 }
 
@@ -82,7 +86,7 @@ section#kontakt {
                 article.contact-text {
                     p {
                         margin: 0;
-                        color: $text-color-secondary;
+                        color: var(--text-color-secondary);
                     }
                     h3 {
                         margin: 0;
@@ -92,7 +96,7 @@ section#kontakt {
         }
     }
 
-    @include media(xl) {
+    @media (max-width: 1199.98px) {
         section#contact-wrapper {
             div.a-wrapper {
                 a.contact {
@@ -107,7 +111,7 @@ section#kontakt {
         }
     }
 
-    @include media(lg) {
+    @media (max-width: 991.98px) {
         section#contact-wrapper {
             aside {
                 width: 100%;
@@ -153,9 +157,9 @@ section#kontakt {
         }
     }
 
-    @include media(md) {
-        padding-block: $section-padding-md;
-        padding-inline: $section-padding-sm;
+    @media (max-width: 767.98px) {
+        padding-block: var(--section-padding-md);
+        padding-inline: var(--section-padding-sm);
 
         section#contact-wrapper {
             div.a-wrapper {

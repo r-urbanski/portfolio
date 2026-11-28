@@ -7,6 +7,8 @@ import { FaReact, FaHtml5, FaCss3Alt, FaSass, FaSquareJs, FaBootstrap, FaFigma, 
 import { SiJquery, SiGimp, SiMongodb, SiPhp, SiApache, SiVisualstudiocode } from 'react-icons/si'
 import { GrMysql } from 'react-icons/gr'
 
+import './technologies.css'
+
 const Tech = ({ icon, tech }) => {
     return (
         <article className='tech'>

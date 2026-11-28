@@ -1,7 +1,9 @@
 import { useRef } from 'react'
 import { useObserver } from '../../hooks/useObserver'
 
-import RobertImg from '../../assets/images/robert.webp'
+import RobertImg from '../../assets/images/robert_2.webp'
+
+import './hero.css'
 
 const Hero = () => {
     const sectionRef = useRef()
@@ -16,8 +18,8 @@ const Hero = () => {
                             Cześć, jestem <span className='blue-text'>Robert Urbański</span>.
                         </h1>
                         <p>
-                            Jak już mogłeś zauważyć, jestem <span className='blue-text'>Fullstack Web Developerem</span> - tworzę strony internetowe od początku
-                            do końca! Jeśli chciałbyś dowiedzieć się więcej o tym co robię - kliknij przycisk poniżej!
+                            Jak już mogłeś zauważyć, jestem <span className='blue-text'>Fullstack Web Developerem</span> - tworzę strony internetowe
+                            od początku do końca! Jeśli chciałbyś dowiedzieć się więcej o tym co robię - kliknij przycisk poniżej!
                         </p>
                         <a className='primary-button' href='/#o-mnie'>
                             Dowiedz się więcej

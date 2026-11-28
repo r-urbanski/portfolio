@@ -1,5 +1,5 @@
 section#o-mnie {
-    padding-block: $section-padding;
+    padding-block: var(--section-padding);
 
     section#skills-wrapper {
         display: flex;
@@ -9,15 +9,17 @@ section#o-mnie {
 
         article.skill {
             border-radius: 10px;
-            background-color: $body-bg-secondary;
+            background-color: var(--body-bg-secondary);
             width: 25%;
 
-            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+            box-shadow: var(--box-shadow);
 
             opacity: 0;
             transform: translateY(20%);
 
-            transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+            transition:
+                opacity 0.3s ease-in-out,
+                transform 0.3s ease-in-out;
 
             div.skill-inner {
                 height: 100%;
@@ -39,7 +41,7 @@ section#o-mnie {
 
                 p {
                     text-align: center;
-                    color: $text-color-secondary;
+                    color: var(--text-color-secondary);
                     font-weight: 300;
                 }
             }
@@ -68,7 +70,7 @@ section#o-mnie {
         }
     }
 
-    @include media(xl) {
+    @media (max-width: 1199.98px) {
         section#skills-wrapper {
             flex-wrap: wrap;
 
@@ -84,8 +86,8 @@ section#o-mnie {
         }
     }
 
-    @include media(md) {
-        padding-block: $section-padding-md;
+    @media (max-width: 767.98px) {
+        padding-block: var(--section-padding-md);
 
         section#skills-wrapper {
             justify-content: center;
@@ -109,7 +111,7 @@ section#o-mnie {
         }
     }
 
-    @include media(sm) {
+    @media (max-width: 575.98px) {
         section#skills-wrapper {
             article.skill {
                 width: 90%;

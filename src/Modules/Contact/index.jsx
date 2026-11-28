@@ -3,6 +3,8 @@ import { useObserver } from '../../hooks/useObserver'
 
 import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa6'
 
+import './contact.css'
+
 const Con = ({ icon, id, type, name, href }) => {
     return id !== 'email' ? (
         <a aria-label={type} target='_blank' rel='noopener noreferrer' className={`contact ${id}`} href={href}>
@@ -71,8 +73,8 @@ const Contact = () => {
                         <p>
                             Jeśli cię zainteresowałem, masz jakieś <span className='blue-text'>pytania</span>, myślisz o
                             <span className='blue-text'> współpracy</span> lub masz jakiś pomysł na<span className='blue-text'> projekt</span> -
-                            <span className='blue-text'> napisz do mnie</span>! Odezwę się do ciebie<span className='blue-text'> najszybciej</span> jak będę
-                            mógł!
+                            <span className='blue-text'> napisz do mnie</span>! Odezwę się do ciebie<span className='blue-text'> najszybciej</span>{' '}
+                            jak będę mógł!
                         </p>
                     </aside>
                     <div ref={contactsRef} className={`a-wrapper ${areContactsVisible ? 'contacts-show' : ''}`}>

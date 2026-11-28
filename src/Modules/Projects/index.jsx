@@ -10,6 +10,8 @@ import Portfolio from '../../assets/images/projects/portfolio.webp'
 
 import { FaGithub } from 'react-icons/fa6'
 
+import './projects.css'
+
 const Project = ({ img, title, text, url, github }) => {
     return (
         <article className='project'>

@@ -1,0 +1,120 @@
+@import './partials/_var.css';
+@import './partials/_reset.css';
+
+.module,
+.full-module {
+    width: 100%;
+    margin-inline: auto;
+    padding-inline: var(--section-padding-sm);
+}
+
+.module {
+    @media (min-width: 576px) {
+        max-width: 540px;
+    }
+    @media (min-width: 768px) {
+        max-width: 720px;
+    }
+    @media (min-width: 992px) {
+        max-width: 960px;
+    }
+    @media (min-width: 1200px) {
+        max-width: 1140px;
+    }
+    @media (min-width: 1400px) {
+        max-width: 1320px;
+    }
+}
+
+img.full-image {
+    max-width: 100%;
+    height: auto;
+}
+
+.bg-opacity {
+    background-color: rgba(37, 37, 37, 0.7);
+}
+
+.blue-text {
+    color: var(--primary-text);
+}
+
+a.primary-button,
+button.primary-button {
+    border: none;
+    background-color: var(--primary-bg);
+    font-size: var(--btn-font-size);
+    padding: 0.75rem 2rem;
+    border-radius: 100px;
+    color: white;
+    cursor: pointer;
+    /* transition: background-color 0.3s ease; */
+
+    &:hover {
+        color: unset;
+        background-color: color-mix(in srgb, #000 15%, var(--primary-bg));
+    }
+}
+
+a.secondary-button,
+button.secondary-button {
+    border: none;
+    background-color: #fff;
+    font-size: var(--btn-font-size);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    color: black;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+
+    &:hover {
+        background-color: color-mix(in srgb, #000 15%, #fff);
+    }
+}
+
+a.github-button,
+button.github-button {
+    border: none;
+    background-color: #010409;
+    padding: 0.5rem 1rem;
+    font-size: var(--btn-font-size);
+    border-radius: 5px;
+    transition: background-color 0.2s ease-in-out;
+
+    &:hover {
+        background-color: color-mix(in srgb, #fff 5%, #010409);
+        color: unset;
+    }
+}
+
+aside.header-section {
+    opacity: 0;
+    transform: translateY(20%);
+    transition:
+        opacity 0.5s ease-out,
+        transform 0.5s ease-out;
+    text-align: center;
+    margin-bottom: 3rem;
+
+    p {
+        color: var(--primary-text);
+    }
+
+    h2 {
+        font-weight: 400;
+    }
+
+    &.text-header-show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes spin90deg {
+    0% {
+        transform: rotate(0);
+    }
+    100% {
+        transform: rotate(90deg);
+    }
+}
